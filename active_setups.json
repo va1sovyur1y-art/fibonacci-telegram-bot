@@ -688,5 +688,20 @@
     "tp4": 0.020333200000000006,
     "candle_time": 1795840200000,
     "status": "waiting"
+  },
+  "ACEUSDT": {
+    "symbol": "ACEUSDT",
+    "direction": "SHORT",
+    "move_pct": 8.232711306256867,
+    "length": 5,
+    "high": 0.0911,
+    "low": 0.0833,
+    "entry": 0.0881204,
+    "alert_level": 0.0872,
+    "stop": 0.0894308,
+    "tp3": 0.08418919999999999,
+    "tp4": 0.08287879999999999,
+    "candle_time": 1795899600000,
+    "status": "waiting"
   }
 }
