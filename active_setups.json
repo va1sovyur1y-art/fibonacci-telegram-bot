@@ -688,35 +688,5 @@
     "tp4": 0.08287879999999999,
     "candle_time": 1795899600000,
     "status": "waiting"
-  },
-  "OPUSDT": {
-    "symbol": "OPUSDT",
-    "direction": "SHORT",
-    "move_pct": 4.184704184704184,
-    "length": 11,
-    "high": 0.0707,
-    "low": 0.0661,
-    "entry": 0.0689428,
-    "alert_level": 0.0684,
-    "stop": 0.0697156,
-    "tp3": 0.06662439999999999,
-    "tp4": 0.06585159999999998,
-    "candle_time": 1795917600000,
-    "status": "waiting"
-  },
-  "LINKUSDT": {
-    "symbol": "LINKUSDT",
-    "direction": "SHORT",
-    "move_pct": 2.4547803617571033,
-    "length": 12,
-    "high": 9.307,
-    "low": 9.017,
-    "entry": 9.19622,
-    "alert_level": 9.161999999999999,
-    "stop": 9.24494,
-    "tp3": 9.050060000000002,
-    "tp4": 9.001340000000003,
-    "candle_time": 1795947300000,
-    "status": "waiting"
   }
 }
