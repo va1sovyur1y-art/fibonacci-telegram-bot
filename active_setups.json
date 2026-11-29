@@ -703,5 +703,20 @@
     "tp4": 0.08287879999999999,
     "candle_time": 1795899600000,
     "status": "waiting"
+  },
+  "OPUSDT": {
+    "symbol": "OPUSDT",
+    "direction": "SHORT",
+    "move_pct": 4.184704184704184,
+    "length": 11,
+    "high": 0.0707,
+    "low": 0.0661,
+    "entry": 0.0689428,
+    "alert_level": 0.0684,
+    "stop": 0.0697156,
+    "tp3": 0.06662439999999999,
+    "tp4": 0.06585159999999998,
+    "candle_time": 1795917600000,
+    "status": "waiting"
   }
 }
