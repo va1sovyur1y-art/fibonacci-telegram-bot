@@ -644,21 +644,6 @@
     "candle_time": 1795570200000,
     "status": "waiting"
   },
-  "WBTCUSDT": {
-    "symbol": "WBTCUSDT",
-    "direction": "LONG",
-    "move_pct": 3.0950022773654258,
-    "length": 12,
-    "high": 60510.13,
-    "low": 58247.13,
-    "entry": 59111.596,
-    "alert_level": 59378.63,
-    "stop": 58731.412,
-    "tp3": 60252.148,
-    "tp4": 60632.332,
-    "candle_time": 1795635000000,
-    "status": "missed"
-  },
   "PORTALUSDT": {
     "symbol": "PORTALUSDT",
     "direction": "SHORT",
@@ -717,6 +702,21 @@
     "tp3": 0.06662439999999999,
     "tp4": 0.06585159999999998,
     "candle_time": 1795917600000,
+    "status": "waiting"
+  },
+  "LINKUSDT": {
+    "symbol": "LINKUSDT",
+    "direction": "SHORT",
+    "move_pct": 2.4547803617571033,
+    "length": 12,
+    "high": 9.307,
+    "low": 9.017,
+    "entry": 9.19622,
+    "alert_level": 9.161999999999999,
+    "stop": 9.24494,
+    "tp3": 9.050060000000002,
+    "tp4": 9.001340000000003,
+    "candle_time": 1795947300000,
     "status": "waiting"
   }
 }
