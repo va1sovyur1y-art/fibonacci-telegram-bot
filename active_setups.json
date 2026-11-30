@@ -689,19 +689,34 @@
     "candle_time": 1795899600000,
     "status": "waiting"
   },
-  "LINKUSDT": {
-    "symbol": "LINKUSDT",
+  "SKHYBUSDT": {
+    "symbol": "SKHYBUSDT",
     "direction": "LONG",
-    "move_pct": 1.366211262912355,
-    "length": 6,
-    "high": 9.169,
-    "low": 9.003,
-    "entry": 9.066412,
-    "alert_level": 9.086,
-    "stop": 9.038524,
-    "tp3": 9.150075999999997,
-    "tp4": 9.177963999999996,
-    "candle_time": 1795998600000,
+    "move_pct": 2.3045930701047537,
+    "length": 11,
+    "high": 127.44,
+    "low": 123.95,
+    "entry": 125.28318,
+    "alert_level": 125.695,
+    "stop": 124.69686,
+    "tp3": 127.04214,
+    "tp4": 127.62846,
+    "candle_time": 1796028300000,
+    "status": "waiting"
+  },
+  "KORUBUSDT": {
+    "symbol": "KORUBUSDT",
+    "direction": "LONG",
+    "move_pct": 2.5899280575539527,
+    "length": 12,
+    "high": 7.19,
+    "low": 6.92,
+    "entry": 7.02314,
+    "alert_level": 7.055,
+    "stop": 6.97778,
+    "tp3": 7.159219999999999,
+    "tp4": 7.204579999999998,
+    "candle_time": 1796028300000,
     "status": "waiting"
   }
 }
