@@ -627,7 +627,7 @@
     "tp3": 702.4973,
     "tp4": 699.2297,
     "candle_time": 1795486500000,
-    "status": "waiting"
+    "status": "alerted"
   },
   "UUSDT": {
     "symbol": "UUSDT",
