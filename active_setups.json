@@ -718,5 +718,20 @@
     "tp4": 7.204579999999998,
     "candle_time": 1796028300000,
     "status": "waiting"
+  },
+  "LINKUSDT": {
+    "symbol": "LINKUSDT",
+    "direction": "LONG",
+    "move_pct": 1.0349870626617228,
+    "length": 5,
+    "high": 9.039,
+    "low": 8.883,
+    "entry": 8.942592,
+    "alert_level": 8.960999999999999,
+    "stop": 8.916383999999999,
+    "tp3": 9.021216,
+    "tp4": 9.047424000000001,
+    "candle_time": 1796200200000,
+    "status": "waiting"
   }
 }
