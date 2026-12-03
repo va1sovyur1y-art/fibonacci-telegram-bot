@@ -614,21 +614,6 @@
     "candle_time": 1795407300000,
     "status": "missed"
   },
-  "MUBUSDT": {
-    "symbol": "MUBUSDT",
-    "direction": "SHORT",
-    "move_pct": 2.178718907720767,
-    "length": 5,
-    "high": 719.73,
-    "low": 700.28,
-    "entry": 712.3001,
-    "alert_level": 710.005,
-    "stop": 715.5677000000001,
-    "tp3": 702.4973,
-    "tp4": 699.2297,
-    "candle_time": 1795486500000,
-    "status": "alerted"
-  },
   "UUSDT": {
     "symbol": "UUSDT",
     "direction": "SHORT",
@@ -717,21 +702,6 @@
     "tp3": 7.159219999999999,
     "tp4": 7.204579999999998,
     "candle_time": 1796028300000,
-    "status": "waiting"
-  },
-  "LINKUSDT": {
-    "symbol": "LINKUSDT",
-    "direction": "LONG",
-    "move_pct": 1.0349870626617228,
-    "length": 5,
-    "high": 9.039,
-    "low": 8.883,
-    "entry": 8.942592,
-    "alert_level": 8.960999999999999,
-    "stop": 8.916383999999999,
-    "tp3": 9.021216,
-    "tp4": 9.047424000000001,
-    "candle_time": 1796200200000,
     "status": "waiting"
   }
 }
