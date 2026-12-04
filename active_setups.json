@@ -688,5 +688,20 @@
     "tp4": 7.204579999999998,
     "candle_time": 1796028300000,
     "status": "waiting"
+  },
+  "RLUSDUSDT": {
+    "symbol": "RLUSDUSDT",
+    "direction": "SHORT",
+    "move_pct": 0.0499151442547614,
+    "length": 5,
+    "high": 1.0018,
+    "low": 1.0012,
+    "entry": 1.0015708,
+    "alert_level": 1.0015,
+    "stop": 1.0016716,
+    "tp3": 1.0012684,
+    "tp4": 1.0011676,
+    "candle_time": 1796398200000,
+    "status": "waiting"
   }
 }
