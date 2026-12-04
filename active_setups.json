@@ -599,21 +599,6 @@
     "candle_time": 1795057200000,
     "status": "alerted"
   },
-  "RLUSDUSDT": {
-    "symbol": "RLUSDUSDT",
-    "direction": "SHORT",
-    "move_pct": 0.039932115403809115,
-    "length": 9,
-    "high": 1.0017,
-    "low": 1.0013,
-    "entry": 1.0015472,
-    "alert_level": 1.0015,
-    "stop": 1.0016144,
-    "tp3": 1.0013456000000003,
-    "tp4": 1.0012784000000003,
-    "candle_time": 1795407300000,
-    "status": "missed"
-  },
   "UUSDT": {
     "symbol": "UUSDT",
     "direction": "SHORT",
