@@ -687,6 +687,6 @@
     "tp3": 1.0012684,
     "tp4": 1.0011676,
     "candle_time": 1796398200000,
-    "status": "waiting"
+    "status": "alerted"
   }
 }
