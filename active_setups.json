@@ -659,21 +659,6 @@
     "candle_time": 1796028300000,
     "status": "waiting"
   },
-  "KORUBUSDT": {
-    "symbol": "KORUBUSDT",
-    "direction": "LONG",
-    "move_pct": 2.5899280575539527,
-    "length": 12,
-    "high": 7.19,
-    "low": 6.92,
-    "entry": 7.02314,
-    "alert_level": 7.055,
-    "stop": 6.97778,
-    "tp3": 7.159219999999999,
-    "tp4": 7.204579999999998,
-    "candle_time": 1796028300000,
-    "status": "missed"
-  },
   "RLUSDUSDT": {
     "symbol": "RLUSDUSDT",
     "direction": "SHORT",
@@ -688,5 +673,20 @@
     "tp4": 1.0011676,
     "candle_time": 1796398200000,
     "status": "alerted"
+  },
+  "LINKUSDT": {
+    "symbol": "LINKUSDT",
+    "direction": "SHORT",
+    "move_pct": 7.162753680859531,
+    "length": 11,
+    "high": 7.568,
+    "low": 6.954,
+    "entry": 7.333451999999999,
+    "alert_level": 7.260999999999999,
+    "stop": 7.436604,
+    "tp3": 7.023995999999998,
+    "tp4": 6.920843999999997,
+    "candle_time": 1796474700000,
+    "status": "waiting"
   }
 }
