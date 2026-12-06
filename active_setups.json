@@ -674,21 +674,6 @@
     "candle_time": 1796398200000,
     "status": "alerted"
   },
-  "LINKUSDT": {
-    "symbol": "LINKUSDT",
-    "direction": "SHORT",
-    "move_pct": 7.162753680859531,
-    "length": 11,
-    "high": 7.568,
-    "low": 6.954,
-    "entry": 7.333451999999999,
-    "alert_level": 7.260999999999999,
-    "stop": 7.436604,
-    "tp3": 7.023995999999998,
-    "tp4": 6.920843999999997,
-    "candle_time": 1796474700000,
-    "status": "alerted"
-  },
   "STRKUSDT": {
     "symbol": "STRKUSDT",
     "direction": "SHORT",
@@ -702,7 +687,7 @@
     "tp3": 0.05928826000000001,
     "tp4": 0.05725714000000001,
     "candle_time": 1796522400000,
-    "status": "waiting"
+    "status": "missed"
   },
   "ALGOUSDT": {
     "symbol": "ALGOUSDT",
