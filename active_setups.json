@@ -688,20 +688,5 @@
     "tp4": 0.05725714000000001,
     "candle_time": 1796522400000,
     "status": "missed"
-  },
-  "ALGOUSDT": {
-    "symbol": "ALGOUSDT",
-    "direction": "SHORT",
-    "move_pct": 6.412213740458019,
-    "length": 9,
-    "high": 0.1316,
-    "low": 0.1213,
-    "entry": 0.12766539999999998,
-    "alert_level": 0.12645,
-    "stop": 0.1293958,
-    "tp3": 0.12247419999999992,
-    "tp4": 0.1207437999999999,
-    "candle_time": 1796522400000,
-    "status": "waiting"
   }
 }
