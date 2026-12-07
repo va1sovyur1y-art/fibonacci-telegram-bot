@@ -688,5 +688,50 @@
     "tp4": 0.05725714000000001,
     "candle_time": 1796522400000,
     "status": "missed"
+  },
+  "ALGOUSDT": {
+    "symbol": "ALGOUSDT",
+    "direction": "SHORT",
+    "move_pct": 9.381980640357408,
+    "length": 11,
+    "high": 0.1346,
+    "low": 0.1212,
+    "entry": 0.1294812,
+    "alert_level": 0.1279,
+    "stop": 0.1317324,
+    "tp3": 0.12272759999999996,
+    "tp4": 0.12047639999999996,
+    "candle_time": 1796602500000,
+    "status": "waiting"
+  },
+  "HBARUSDT": {
+    "symbol": "HBARUSDT",
+    "direction": "LONG",
+    "move_pct": 2.0354695687222977,
+    "length": 6,
+    "high": 0.05082,
+    "low": 0.04954,
+    "entry": 0.05002896,
+    "alert_level": 0.05018,
+    "stop": 0.04981392,
+    "tp3": 0.050674079999999996,
+    "tp4": 0.050889119999999996,
+    "candle_time": 1796602500000,
+    "status": "waiting"
+  },
+  "LTCUSDT": {
+    "symbol": "LTCUSDT",
+    "direction": "LONG",
+    "move_pct": 1.932650073206453,
+    "length": 7,
+    "high": 35.13,
+    "low": 33.96,
+    "entry": 34.40694,
+    "alert_level": 34.545,
+    "stop": 34.21038,
+    "tp3": 34.99661999999999,
+    "tp4": 35.19317999999999,
+    "candle_time": 1796602500000,
+    "status": "waiting"
   }
 }
