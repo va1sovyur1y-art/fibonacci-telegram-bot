@@ -657,7 +657,7 @@
     "tp3": 127.04214,
     "tp4": 127.62846,
     "candle_time": 1796028300000,
-    "status": "waiting"
+    "status": "missed"
   },
   "RLUSDUSDT": {
     "symbol": "RLUSDUSDT",
@@ -701,21 +701,6 @@
     "stop": 0.1317324,
     "tp3": 0.12272759999999996,
     "tp4": 0.12047639999999996,
-    "candle_time": 1796602500000,
-    "status": "waiting"
-  },
-  "HBARUSDT": {
-    "symbol": "HBARUSDT",
-    "direction": "LONG",
-    "move_pct": 2.0354695687222977,
-    "length": 6,
-    "high": 0.05082,
-    "low": 0.04954,
-    "entry": 0.05002896,
-    "alert_level": 0.05018,
-    "stop": 0.04981392,
-    "tp3": 0.050674079999999996,
-    "tp4": 0.050889119999999996,
     "candle_time": 1796602500000,
     "status": "waiting"
   },
