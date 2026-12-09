@@ -597,7 +597,7 @@
     "tp3": 1.0004911999999997,
     "tp4": 1.0003567999999996,
     "candle_time": 1795570200000,
-    "status": "waiting"
+    "status": "alerted"
   },
   "PORTALUSDT": {
     "symbol": "PORTALUSDT",
@@ -717,6 +717,21 @@
     "tp3": 34.99661999999999,
     "tp4": 35.19317999999999,
     "candle_time": 1796602500000,
+    "status": "waiting"
+  },
+  "WINUSDT": {
+    "symbol": "WINUSDT",
+    "direction": "SHORT",
+    "move_pct": 6.269054878048776,
+    "length": 10,
+    "high": 5.25e-05,
+    "low": 4.86e-05,
+    "entry": 5.10102e-05,
+    "alert_level": 5.055e-05,
+    "stop": 5.16654e-05,
+    "tp3": 4.90446e-05,
+    "tp4": 4.83894e-05,
+    "candle_time": 1796788800000,
     "status": "waiting"
   }
 }
