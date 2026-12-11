@@ -524,21 +524,6 @@
     "candle_time": 1794641400000,
     "status": "waiting"
   },
-  "SHELLUSDT": {
-    "symbol": "SHELLUSDT",
-    "direction": "SHORT",
-    "move_pct": 14.167127836192584,
-    "length": 9,
-    "high": 0.03616,
-    "low": 0.02915,
-    "entry": 0.03348218,
-    "alert_level": 0.032654999999999997,
-    "stop": 0.03465986,
-    "tp3": 0.02994914,
-    "tp4": 0.02877146,
-    "candle_time": 1794652200000,
-    "status": "waiting"
-  },
   "AVAXUSDT": {
     "symbol": "AVAXUSDT",
     "direction": "SHORT",
@@ -643,21 +628,6 @@
     "tp4": 0.08287879999999999,
     "candle_time": 1795899600000,
     "status": "waiting"
-  },
-  "SKHYBUSDT": {
-    "symbol": "SKHYBUSDT",
-    "direction": "LONG",
-    "move_pct": 2.3045930701047537,
-    "length": 11,
-    "high": 127.44,
-    "low": 123.95,
-    "entry": 125.28318,
-    "alert_level": 125.695,
-    "stop": 124.69686,
-    "tp3": 127.04214,
-    "tp4": 127.62846,
-    "candle_time": 1796028300000,
-    "status": "missed"
   },
   "RLUSDUSDT": {
     "symbol": "RLUSDUSDT",
