@@ -703,20 +703,5 @@
     "tp4": 0.056602400000000025,
     "candle_time": 1797155100000,
     "status": "waiting"
-  },
-  "MONUSDT": {
-    "symbol": "MONUSDT",
-    "direction": "SHORT",
-    "move_pct": 2.7403156384504928,
-    "length": 10,
-    "high": 0.006984,
-    "low": 0.00676,
-    "entry": 0.006898432,
-    "alert_level": 0.006872,
-    "stop": 0.006936064,
-    "tp3": 0.006785536000000003,
-    "tp4": 0.006747904000000003,
-    "candle_time": 1797155100000,
-    "status": "alerted"
   }
 }
