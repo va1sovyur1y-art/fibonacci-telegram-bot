@@ -703,5 +703,20 @@
     "tp4": 0.056602400000000025,
     "candle_time": 1797155100000,
     "status": "waiting"
+  },
+  "TAOUSDT": {
+    "symbol": "TAOUSDT",
+    "direction": "LONG",
+    "move_pct": 2.403846153846154,
+    "length": 5,
+    "high": 150.0,
+    "low": 145.2,
+    "entry": 147.0336,
+    "alert_level": 147.6,
+    "stop": 146.22719999999998,
+    "tp3": 149.45280000000008,
+    "tp4": 150.2592000000001,
+    "candle_time": 1797337800000,
+    "status": "waiting"
   }
 }
