@@ -479,21 +479,6 @@
     "candle_time": 1794392100000,
     "status": "waiting"
   },
-  "SPCXBUSDT": {
-    "symbol": "SPCXBUSDT",
-    "direction": "SHORT",
-    "move_pct": 1.5349246061261625,
-    "length": 5,
-    "high": 148.06,
-    "low": 144.69,
-    "entry": 146.77266,
-    "alert_level": 146.375,
-    "stop": 147.33882,
-    "tp3": 145.07418,
-    "tp4": 144.50802000000002,
-    "candle_time": 1794402900000,
-    "status": "alerted"
-  },
   "GRAMUSDT": {
     "symbol": "GRAMUSDT",
     "direction": "SHORT",
@@ -717,6 +702,21 @@
     "tp3": 149.45280000000008,
     "tp4": 150.2592000000001,
     "candle_time": 1797337800000,
+    "status": "waiting"
+  },
+  "EDENUSDT": {
+    "symbol": "EDENUSDT",
+    "direction": "LONG",
+    "move_pct": 20.843373493975907,
+    "length": 10,
+    "high": 0.06272,
+    "low": 0.0487,
+    "entry": 0.05405564,
+    "alert_level": 0.055709999999999996,
+    "stop": 0.05170028,
+    "tp3": 0.061121720000000004,
+    "tp4": 0.06347708,
+    "candle_time": 1797399900000,
     "status": "waiting"
   }
 }
