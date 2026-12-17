@@ -718,5 +718,20 @@
     "tp4": 0.06347708,
     "candle_time": 1797399900000,
     "status": "waiting"
+  },
+  "SPCXBUSDT": {
+    "symbol": "SPCXBUSDT",
+    "direction": "LONG",
+    "move_pct": 0.84774499830451,
+    "length": 12,
+    "high": 148.8,
+    "low": 147.27,
+    "entry": 147.85446000000002,
+    "alert_level": 148.03500000000003,
+    "stop": 147.59742,
+    "tp3": 148.62558000000007,
+    "tp4": 148.8826200000001,
+    "candle_time": 1797476400000,
+    "status": "waiting"
   }
 }
