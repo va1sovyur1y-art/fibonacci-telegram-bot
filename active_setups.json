@@ -477,7 +477,7 @@
     "tp3": 0.20330905999999999,
     "tp4": 0.18998833999999998,
     "candle_time": 1794392100000,
-    "status": "waiting"
+    "status": "missed"
   },
   "GRAMUSDT": {
     "symbol": "GRAMUSDT",
