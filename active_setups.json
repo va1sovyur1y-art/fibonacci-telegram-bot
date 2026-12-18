@@ -464,21 +464,6 @@
     "candle_time": 1794384900000,
     "status": "waiting"
   },
-  "INITUSDT": {
-    "symbol": "INITUSDT",
-    "direction": "SHORT",
-    "move_pct": 21.087522992029438,
-    "length": 7,
-    "high": 0.27356,
-    "low": 0.19427,
-    "entry": 0.24327122,
-    "alert_level": 0.233915,
-    "stop": 0.25659194,
-    "tp3": 0.20330905999999999,
-    "tp4": 0.18998833999999998,
-    "candle_time": 1794392100000,
-    "status": "missed"
-  },
   "GRAMUSDT": {
     "symbol": "GRAMUSDT",
     "direction": "SHORT",
@@ -747,6 +732,21 @@
     "tp3": 39.257279999999994,
     "tp4": 38.83391999999999,
     "candle_time": 1797500700000,
+    "status": "waiting"
+  },
+  "UUSDT": {
+    "symbol": "UUSDT",
+    "direction": "LONG",
+    "move_pct": 0.022983222247776578,
+    "length": 3,
+    "high": 1.00107,
+    "low": 1.00072,
+    "entry": 1.0008537,
+    "alert_level": 1.0008949999999999,
+    "stop": 1.0007949,
+    "tp3": 1.0010300999999997,
+    "tp4": 1.0010888999999996,
+    "candle_time": 1797606000000,
     "status": "waiting"
   }
 }
