@@ -748,20 +748,5 @@
     "tp4": 38.83391999999999,
     "candle_time": 1797500700000,
     "status": "waiting"
-  },
-  "UUSDT": {
-    "symbol": "UUSDT",
-    "direction": "SHORT",
-    "move_pct": 0.02896553101810081,
-    "length": 5,
-    "high": 1.0012,
-    "low": 1.0009,
-    "entry": 1.0010854,
-    "alert_level": 1.00105,
-    "stop": 1.0011358000000001,
-    "tp3": 1.0009341999999997,
-    "tp4": 1.0008837999999995,
-    "candle_time": 1797550200000,
-    "status": "waiting"
   }
 }
