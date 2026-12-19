@@ -749,21 +749,6 @@
     "candle_time": 1797633900000,
     "status": "alerted"
   },
-  "MMTUSDT": {
-    "symbol": "MMTUSDT",
-    "direction": "SHORT",
-    "move_pct": 12.90505969300739,
-    "length": 10,
-    "high": 0.1793,
-    "low": 0.1508,
-    "entry": 0.16841299999999998,
-    "alert_level": 0.16504999999999997,
-    "stop": 0.173201,
-    "tp3": 0.15404899999999994,
-    "tp4": 0.14926099999999992,
-    "candle_time": 1797633900000,
-    "status": "missed"
-  },
   "INITUSDT": {
     "symbol": "INITUSDT",
     "direction": "LONG",
@@ -777,6 +762,21 @@
     "tp3": 0.27979056,
     "tp4": 0.28247184000000003,
     "candle_time": 1797644700000,
+    "status": "waiting"
+  },
+  "MMTUSDT": {
+    "symbol": "MMTUSDT",
+    "direction": "LONG",
+    "move_pct": 11.033743974290308,
+    "length": 8,
+    "high": 0.226,
+    "low": 0.182,
+    "entry": 0.19880799999999998,
+    "alert_level": 0.20400000000000001,
+    "stop": 0.191416,
+    "tp3": 0.22098399999999993,
+    "tp4": 0.2283759999999999,
+    "candle_time": 1797686100000,
     "status": "waiting"
   }
 }
