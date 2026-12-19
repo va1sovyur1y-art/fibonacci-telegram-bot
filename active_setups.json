@@ -762,7 +762,7 @@
     "tp3": 0.15404899999999994,
     "tp4": 0.14926099999999992,
     "candle_time": 1797633900000,
-    "status": "waiting"
+    "status": "missed"
   },
   "INITUSDT": {
     "symbol": "INITUSDT",
