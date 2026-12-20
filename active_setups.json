@@ -777,6 +777,21 @@
     "tp3": 0.2720117799999999,
     "tp4": 0.2523944199999999,
     "candle_time": 1797701400000,
+    "status": "alerted"
+  },
+  "FETUSDT": {
+    "symbol": "FETUSDT",
+    "direction": "LONG",
+    "move_pct": 4.47941888619854,
+    "length": 6,
+    "high": 0.0869,
+    "low": 0.0826,
+    "entry": 0.0842426,
+    "alert_level": 0.08475,
+    "stop": 0.0835202,
+    "tp3": 0.0864098,
+    "tp4": 0.08713219999999999,
+    "candle_time": 1797773400000,
     "status": "waiting"
   }
 }
