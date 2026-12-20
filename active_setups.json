@@ -792,6 +792,21 @@
     "tp3": 0.0864098,
     "tp4": 0.08713219999999999,
     "candle_time": 1797773400000,
+    "status": "missed"
+  },
+  "RESOLVUSDT": {
+    "symbol": "RESOLVUSDT",
+    "direction": "SHORT",
+    "move_pct": 11.227544910179638,
+    "length": 3,
+    "high": 0.01371,
+    "low": 0.0118,
+    "entry": 0.01298038,
+    "alert_level": 0.012754999999999999,
+    "stop": 0.01330126,
+    "tp3": 0.012017739999999997,
+    "tp4": 0.011696859999999996,
+    "candle_time": 1797788700000,
     "status": "waiting"
   }
 }
