@@ -793,5 +793,20 @@
     "tp4": 0.011696859999999996,
     "candle_time": 1797788700000,
     "status": "waiting"
+  },
+  "ONDOUSDT": {
+    "symbol": "ONDOUSDT",
+    "direction": "SHORT",
+    "move_pct": 3.1754294638209237,
+    "length": 11,
+    "high": 0.1928,
+    "low": 0.1856,
+    "entry": 0.19004959999999999,
+    "alert_level": 0.18919999999999998,
+    "stop": 0.1912592,
+    "tp3": 0.18642079999999997,
+    "tp4": 0.18521119999999996,
+    "candle_time": 1797831900000,
+    "status": "waiting"
   }
 }
