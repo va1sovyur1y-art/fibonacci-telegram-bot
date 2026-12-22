@@ -822,6 +822,21 @@
     "tp3": 0.0076885799999999995,
     "tp4": 0.00802962,
     "candle_time": 1797908400000,
+    "status": "missed"
+  },
+  "ANTBUSDT": {
+    "symbol": "ANTBUSDT",
+    "direction": "SHORT",
+    "move_pct": 1.1260492731863823,
+    "length": 7,
+    "high": 146.55,
+    "low": 144.33,
+    "entry": 145.70196,
+    "alert_level": 145.44,
+    "stop": 146.07492000000002,
+    "tp3": 144.58308,
+    "tp4": 144.21012,
+    "candle_time": 1797934500000,
     "status": "waiting"
   }
 }
