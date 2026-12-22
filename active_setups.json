@@ -808,5 +808,20 @@
     "tp4": 0.18521119999999996,
     "candle_time": 1797831900000,
     "status": "waiting"
+  },
+  "HOMEUSDT": {
+    "symbol": "HOMEUSDT",
+    "direction": "LONG",
+    "move_pct": 16.233766233766232,
+    "length": 3,
+    "high": 0.00792,
+    "low": 0.00589,
+    "entry": 0.00666546,
+    "alert_level": 0.006905,
+    "stop": 0.00632442,
+    "tp3": 0.0076885799999999995,
+    "tp4": 0.00802962,
+    "candle_time": 1797908400000,
+    "status": "waiting"
   }
 }
