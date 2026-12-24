@@ -734,21 +734,6 @@
     "candle_time": 1797500700000,
     "status": "waiting"
   },
-  "UUSDT": {
-    "symbol": "UUSDT",
-    "direction": "SHORT",
-    "move_pct": 0.014987111084476798,
-    "length": 8,
-    "high": 1.00087,
-    "low": 1.00071,
-    "entry": 1.00080888,
-    "alert_level": 1.0007899999999998,
-    "stop": 1.00083576,
-    "tp3": 1.0007282399999997,
-    "tp4": 1.0007013599999997,
-    "candle_time": 1797633900000,
-    "status": "alerted"
-  },
   "MMTUSDT": {
     "symbol": "MMTUSDT",
     "direction": "SHORT",
@@ -837,6 +822,6 @@
     "tp3": 0.23128240000000003,
     "tp4": 0.23941360000000003,
     "candle_time": 1798074900000,
-    "status": "waiting"
+    "status": "missed"
   }
 }
