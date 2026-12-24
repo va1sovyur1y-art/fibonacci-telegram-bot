@@ -823,5 +823,20 @@
     "tp4": 0.00802962,
     "candle_time": 1797908400000,
     "status": "missed"
+  },
+  "DIAUSDT": {
+    "symbol": "DIAUSDT",
+    "direction": "LONG",
+    "move_pct": 19.49974476773865,
+    "length": 9,
+    "high": 0.2368,
+    "low": 0.1884,
+    "entry": 0.2068888,
+    "alert_level": 0.2126,
+    "stop": 0.1987576,
+    "tp3": 0.23128240000000003,
+    "tp4": 0.23941360000000003,
+    "candle_time": 1798074900000,
+    "status": "waiting"
   }
 }
