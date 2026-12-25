@@ -823,5 +823,35 @@
     "tp4": 161.36881999999994,
     "candle_time": 1798123500000,
     "status": "alerted"
+  },
+  "UUSDT": {
+    "symbol": "UUSDT",
+    "direction": "LONG",
+    "move_pct": 0.007996641410593346,
+    "length": 12,
+    "high": 1.00051,
+    "low": 1.00041,
+    "entry": 1.0004482000000001,
+    "alert_level": 1.00046,
+    "stop": 1.0004314,
+    "tp3": 1.0004986000000002,
+    "tp4": 1.0005154000000003,
+    "candle_time": 1798227000000,
+    "status": "waiting"
+  },
+  "CATIUSDT": {
+    "symbol": "CATIUSDT",
+    "direction": "LONG",
+    "move_pct": 10.987868284228766,
+    "length": 5,
+    "high": 0.06567,
+    "low": 0.05744,
+    "entry": 0.06058386,
+    "alert_level": 0.061555,
+    "stop": 0.05920122,
+    "tp3": 0.06473178000000002,
+    "tp4": 0.06611442000000002,
+    "candle_time": 1798227000000,
+    "status": "waiting"
   }
 }
