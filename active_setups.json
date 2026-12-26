@@ -838,20 +838,5 @@
     "tp4": 1.0005154000000003,
     "candle_time": 1798227000000,
     "status": "waiting"
-  },
-  "CATIUSDT": {
-    "symbol": "CATIUSDT",
-    "direction": "LONG",
-    "move_pct": 7.526881720430108,
-    "length": 12,
-    "high": 0.05633,
-    "low": 0.05174,
-    "entry": 0.05349338,
-    "alert_level": 0.054035,
-    "stop": 0.05272226,
-    "tp3": 0.05580674,
-    "tp4": 0.05657786,
-    "candle_time": 1798254000000,
-    "status": "waiting"
   }
 }
