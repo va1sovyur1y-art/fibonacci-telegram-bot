@@ -824,34 +824,19 @@
     "candle_time": 1798227000000,
     "status": "waiting"
   },
-  "MOVEUSDT": {
-    "symbol": "MOVEUSDT",
+  "SAHARAUSDT": {
+    "symbol": "SAHARAUSDT",
     "direction": "LONG",
-    "move_pct": 4.33383394121433,
-    "length": 7,
-    "high": 0.00489,
-    "low": 0.004641,
-    "entry": 0.004736118,
-    "alert_level": 0.004765500000000001,
-    "stop": 0.004694286,
-    "tp3": 0.004861614000000001,
-    "tp4": 0.004903446000000001,
-    "candle_time": 1798326900000,
-    "status": "waiting"
-  },
-  "MEUSDT": {
-    "symbol": "MEUSDT",
-    "direction": "LONG",
-    "move_pct": 3.8010769718086777,
+    "move_pct": 23.529411764705877,
     "length": 8,
-    "high": 0.03333,
-    "low": 0.03147,
-    "entry": 0.03218052,
-    "alert_level": 0.0324,
-    "stop": 0.03186804,
-    "tp3": 0.03311795999999999,
-    "tp4": 0.033430439999999985,
-    "candle_time": 1798326900000,
+    "high": 0.005,
+    "low": 0.00389,
+    "entry": 0.00431402,
+    "alert_level": 0.004445,
+    "stop": 0.00412754,
+    "tp3": 0.0048734600000000005,
+    "tp4": 0.005059940000000001,
+    "candle_time": 1798338600000,
     "status": "waiting"
   }
 }
