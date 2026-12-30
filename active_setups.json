@@ -599,21 +599,6 @@
     "candle_time": 1796398200000,
     "status": "alerted"
   },
-  "STRKUSDT": {
-    "symbol": "STRKUSDT",
-    "direction": "SHORT",
-    "move_pct": 14.694351677072751,
-    "length": 3,
-    "high": 0.07,
-    "low": 0.05791,
-    "entry": 0.06538162,
-    "alert_level": 0.06395500000000001,
-    "stop": 0.06741274,
-    "tp3": 0.05928826000000001,
-    "tp4": 0.05725714000000001,
-    "candle_time": 1796522400000,
-    "status": "missed"
-  },
   "ALGOUSDT": {
     "symbol": "ALGOUSDT",
     "direction": "SHORT",
@@ -822,6 +807,36 @@
     "tp3": 0.004586120000000001,
     "tp4": 0.004488680000000001,
     "candle_time": 1798416000000,
+    "status": "waiting"
+  },
+  "BANANAUSDT": {
+    "symbol": "BANANAUSDT",
+    "direction": "LONG",
+    "move_pct": 25.422932330827063,
+    "length": 10,
+    "high": 5.539,
+    "low": 4.195,
+    "entry": 4.708408,
+    "alert_level": 4.867,
+    "stop": 4.482616,
+    "tp3": 5.385784000000001,
+    "tp4": 5.611576000000001,
+    "candle_time": 1798650000000,
+    "status": "waiting"
+  },
+  "REDUSDT": {
+    "symbol": "REDUSDT",
+    "direction": "LONG",
+    "move_pct": 11.45996860282574,
+    "length": 7,
+    "high": 0.13847,
+    "low": 0.11803,
+    "entry": 0.12583808,
+    "alert_level": 0.12825,
+    "stop": 0.12240416,
+    "tp3": 0.13613983999999996,
+    "tp4": 0.13957375999999996,
+    "candle_time": 1798650000000,
     "status": "waiting"
   }
 }
