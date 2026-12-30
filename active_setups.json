@@ -823,20 +823,5 @@
     "tp4": 0.004488680000000001,
     "candle_time": 1798416000000,
     "status": "waiting"
-  },
-  "BANKUSDT": {
-    "symbol": "BANKUSDT",
-    "direction": "LONG",
-    "move_pct": 17.777777777777786,
-    "length": 12,
-    "high": 0.0223,
-    "low": 0.0176,
-    "entry": 0.0193954,
-    "alert_level": 0.019950000000000002,
-    "stop": 0.018605800000000002,
-    "tp3": 0.021764199999999994,
-    "tp4": 0.022553799999999992,
-    "candle_time": 1798560900000,
-    "status": "missed"
   }
 }
