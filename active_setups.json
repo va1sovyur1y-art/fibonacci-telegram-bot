@@ -702,7 +702,7 @@
     "tp3": 39.257279999999994,
     "tp4": 38.83391999999999,
     "candle_time": 1797500700000,
-    "status": "waiting"
+    "status": "missed"
   },
   "MMTUSDT": {
     "symbol": "MMTUSDT",
@@ -837,6 +837,21 @@
     "tp3": 0.0817371,
     "tp4": 0.08339189999999999,
     "candle_time": 1798685100000,
+    "status": "waiting"
+  },
+  "REDUSDT": {
+    "symbol": "REDUSDT",
+    "direction": "SHORT",
+    "move_pct": 7.077230965159642,
+    "length": 9,
+    "high": 0.11073,
+    "low": 0.09923,
+    "entry": 0.106337,
+    "alert_level": 0.10497999999999999,
+    "stop": 0.10826899999999999,
+    "tp3": 0.10054100000000003,
+    "tp4": 0.09860900000000004,
+    "candle_time": 1798712100000,
     "status": "waiting"
   }
 }
