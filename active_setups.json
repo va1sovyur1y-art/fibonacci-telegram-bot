@@ -807,7 +807,7 @@
     "tp3": 4.116639999999998,
     "tp4": 3.988959999999997,
     "candle_time": 1798669800000,
-    "status": "waiting"
+    "status": "missed"
   },
   "REDUSDT": {
     "symbol": "REDUSDT",
@@ -837,6 +837,6 @@
     "tp3": 0.07467830000000003,
     "tp4": 0.07367870000000004,
     "candle_time": 1798739100000,
-    "status": "waiting"
+    "status": "alerted"
   }
 }
