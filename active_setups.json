@@ -823,5 +823,20 @@
     "tp4": 3.988959999999997,
     "candle_time": 1798669800000,
     "status": "waiting"
+  },
+  "STRKUSDT": {
+    "symbol": "STRKUSDT",
+    "direction": "LONG",
+    "move_pct": 12.458971553610493,
+    "length": 11,
+    "high": 0.08286,
+    "low": 0.07301,
+    "entry": 0.0767727,
+    "alert_level": 0.077935,
+    "stop": 0.0751179,
+    "tp3": 0.0817371,
+    "tp4": 0.08339189999999999,
+    "candle_time": 1798685100000,
+    "status": "waiting"
   }
 }
