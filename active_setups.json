@@ -794,21 +794,6 @@
     "candle_time": 1798416000000,
     "status": "waiting"
   },
-  "BANANAUSDT": {
-    "symbol": "BANANAUSDT",
-    "direction": "SHORT",
-    "move_pct": 15.042016806722694,
-    "length": 12,
-    "high": 4.79,
-    "low": 4.03,
-    "entry": 4.49968,
-    "alert_level": 4.41,
-    "stop": 4.62736,
-    "tp3": 4.116639999999998,
-    "tp4": 3.988959999999997,
-    "candle_time": 1798669800000,
-    "status": "missed"
-  },
   "REDUSDT": {
     "symbol": "REDUSDT",
     "direction": "SHORT",
