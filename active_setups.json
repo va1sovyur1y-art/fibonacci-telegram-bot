@@ -822,7 +822,7 @@
     "tp3": 0.08183270000000001,
     "tp4": 0.08258030000000001,
     "candle_time": 1798803000000,
-    "status": "waiting"
+    "status": "missed"
   },
   "BANANAUSDT": {
     "symbol": "BANANAUSDT",
@@ -837,6 +837,6 @@
     "tp3": 4.734354000000002,
     "tp4": 4.623306000000003,
     "candle_time": 1798803000000,
-    "status": "waiting"
+    "status": "alerted"
   }
 }
