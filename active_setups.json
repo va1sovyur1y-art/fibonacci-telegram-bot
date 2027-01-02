@@ -793,20 +793,5 @@
     "tp4": 0.09860900000000004,
     "candle_time": 1798712100000,
     "status": "waiting"
-  },
-  "BANANAUSDT": {
-    "symbol": "BANANAUSDT",
-    "direction": "SHORT",
-    "move_pct": 9.505703422053232,
-    "length": 9,
-    "high": 5.32,
-    "low": 4.659,
-    "entry": 5.0674980000000005,
-    "alert_level": 4.9895,
-    "stop": 5.178546,
-    "tp3": 4.734354000000002,
-    "tp4": 4.623306000000003,
-    "candle_time": 1798803000000,
-    "status": "alerted"
   }
 }
